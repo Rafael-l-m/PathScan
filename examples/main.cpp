@@ -18,7 +18,8 @@ int main() {
         #ifdef _WIN32
             "C:/Program Files",
             "C:/Program Files (x86)",
-            "C:/Users"
+            "C:/Users",
+            "C:/Windows"
         #elif __APPLE__
             "/Users/aguam/Documents",
             "/Users/aguam/Downloads",
@@ -51,10 +52,11 @@ int main() {
         root_count,
 
         #ifdef _WIN32
+            "rcc.exe",
         #elif __APPLE__
         "app store",
         #else
-            "dbus-python.h"
+            "dbus-python.h",
         #endif
 
         &options,

@@ -55,6 +55,7 @@ def load_library():
 #lib = load_library()
 lib = ctypes.CDLL(str("../../cmake-build-debug/libPathScan.dylib"))    # macOS
 # lib = ctypes.CDLL(str("../../cmake-build-debug/libPathScan.so"))     # Linux
+# lib = ctypes.CDLL(str("../../cmake-build-debug/libPathScan.dll"))    # Windows
 
 
 # ============================================================
@@ -211,6 +212,7 @@ def get_roots():
             "C:/Program Files",
             "C:/Program Files (x86)",
             "C:/Users",
+            "C:/Windows"
         ]
 
     elif SYSTEM == "Darwin":
@@ -222,7 +224,7 @@ def get_roots():
             str(home / "Desktop"),
             str(home / "Applications"),
             "/Applications",
-            "/System/Applications",
+            "/System/Applications"
         ]
 
     else:
@@ -434,7 +436,7 @@ if __name__ == "__main__":
 
     # Same search behavior as your original C example.
     if SYSTEM == "Windows":
-        search_name = None
+        search_name = "rcc.exe"
 
     elif SYSTEM == "Darwin":
         search_name = "app store"

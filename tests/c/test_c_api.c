@@ -15,7 +15,8 @@ int main(void) {
         #ifdef _WIN32
             "C:/Program Files",
             "C:/Program Files (x86)",
-            "C:/Users"
+            "C:/Users",
+            "C:/Windows"
         #elif __APPLE__
             "/Users/aguam/Documents",
             "/Users/aguam/Downloads",
@@ -44,7 +45,7 @@ int main(void) {
     const size_t root_count = sizeof(roots) / sizeof(roots[0]);
 
     #ifdef _WIN32
-        const char* search_name = NULL;
+        const char* search_name = "rcc.exe";
     #elif __APPLE__
         const char* search_name = "app store";
     #else
