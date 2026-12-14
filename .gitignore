@@ -1,0 +1,109 @@
+# ========================================
+# Build directories
+# ========================================
+build/
+build-*/
+cmake-build-*/
+out/
+dist/
+
+# ========================================
+# CMake generated files
+# ========================================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+CMakeUserPresets.json
+
+# ========================================
+# Compiled binaries and libraries
+# ========================================
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# ========================================
+# Debug symbols and profiling
+# ========================================
+*.pdb
+*.ilk
+*.idb
+*.dSYM/
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+*.prof
+*.coverage
+
+# ========================================
+# IDEs and editors
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ========================================
+# Temporary files and logs
+# ========================================
+*.tmp
+*.temp
+*.log
+*.bak
+*.orig
+*.rej
+
+# ========================================
+# Testing artifacts
+# ========================================
+Testing/
+test-results/
+coverage/
+htmlcov/
+
+# ========================================
+# Package managers / dependencies
+# ========================================
+# Uncomment if dependencies are generated locally
+# /vendor/
+# /third_party/
+
+# ========================================
+# OS generated files
+# ========================================
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ========================================
+# Environment / local configuration
+# ========================================
+.env
+.env.*
+!.env.example
+
+# ========================================
+# Python tooling (if used for scripts)
+# ========================================
+__pycache__/
+*.py[cod]
+.pytest_cache/

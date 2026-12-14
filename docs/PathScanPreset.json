@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "library": "PathScan",
+  "description": "Reusable scanning configurations for PathScan.",
+  "presets": {
+    "default": {
+      "description": "Default balanced file scanning.",
+      "options": {
+        "max_depth": 0,
+        "max_results": 0,
+        "include_hidden": 1,
+        "follow_symlinks": 0,
+        "executable_only": 0,
+        "case_insensitive": 1
+      }
+    },
+    "fast": {
+      "description": "Limited-depth scanning for faster discovery.",
+      "options": {
+        "max_depth": 2,
+        "max_results": 100,
+        "include_hidden": 0,
+        "follow_symlinks": 0,
+        "executable_only": 0,
+        "case_insensitive": 1
+      }
+    },
+    "thorough": {
+      "description": "Deep scanning with all matching files included.",
+      "options": {
+        "max_depth": 0,
+        "max_results": 0,
+        "include_hidden": 1,
+        "follow_symlinks": 0,
+        "executable_only": 0,
+        "case_insensitive": 1
+      }
+    },
+    "executables": {
+      "description": "Search for executable files.",
+      "options": {
+        "max_depth": 0,
+        "max_results": 0,
+        "include_hidden": 1,
+        "follow_symlinks": 0,
+        "executable_only": 1,
+        "case_insensitive": 1
+      }
+    },
+    "strict": {
+      "description": "Case-sensitive search excluding hidden entries.",
+      "options": {
+        "max_depth": 0,
+        "max_results": 0,
+        "include_hidden": 0,
+        "follow_symlinks": 0,
+        "executable_only": 0,
+        "case_insensitive": 0
+      }
+    }
+  }
+}
