@@ -25,7 +25,10 @@ int main(void) {
             "/System/Applications"
         #else
             "/opt",
-            "/usr/local/opt"
+            "/etc",
+            "/root",
+            "/var/lib/private",
+            "/home/aguam"
         #endif
     };
 
@@ -45,7 +48,7 @@ int main(void) {
     #elif __APPLE__
         const char* search_name = "app store";
     #else
-        const char* search_name = NULL;
+        const char* search_name = "dbus-python.h";
     #endif
 
     const ps_status status = ps_find_file(

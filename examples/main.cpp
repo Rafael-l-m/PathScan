@@ -27,8 +27,11 @@ int main() {
             "/Applications",
             "/System/Applications"
         #else
-            "/opt"
-            "/usr/local/opt"
+            "/opt",
+            "/etc",
+            "/root",
+            "/var/lib/private",
+            "/home/aguam"
         #endif
     };
 
@@ -41,7 +44,7 @@ int main() {
     ps_result_list results;
     ps_result_list_init(&results);
 
-    const auto root_count = std::size(roots);
+    constexpr auto root_count = std::size(roots);
 
     const auto status = ps_find_file(
         roots,
@@ -51,6 +54,7 @@ int main() {
         #elif __APPLE__
         "app store",
         #else
+            "dbus-python.h"
         #endif
 
         &options,

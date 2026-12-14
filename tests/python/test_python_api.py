@@ -54,6 +54,7 @@ def load_library():
 
 #lib = load_library()
 lib = ctypes.CDLL(str("../../cmake-build-debug/libPathScan.dylib"))    # macOS
+# lib = ctypes.CDLL(str("../../cmake-build-debug/libPathScan.so"))     # Linux
 
 
 # ============================================================
@@ -227,7 +228,10 @@ def get_roots():
     else:
         roots = [
             "/opt",
-            "/usr/local/opt",
+            "/etc",
+            "/root",
+            "/var/lib/private",
+            "/home/aguam"
         ]
 
     # Only use directories that currently exist.
@@ -436,7 +440,7 @@ if __name__ == "__main__":
         search_name = "app store"
 
     else:
-        search_name = None
+        search_name = "dbus-python.h"
 
     print("\nSearching files...\n")
 
