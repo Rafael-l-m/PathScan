@@ -52,7 +52,7 @@ int main() {
         root_count,
 
         #ifdef _WIN32
-            "rcc.exe",
+            "main.cpp",
         #elif __APPLE__
         "app store",
         #else

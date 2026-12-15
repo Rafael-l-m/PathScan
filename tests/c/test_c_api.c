@@ -10,7 +10,7 @@ static void logger(const ps_log_level level, const char* message, void* user_dat
     printf("[PathScan][%d] %s\n", (int)level, message);
 }
 
-int main(void) {
+int main() {
     const char* roots[] = {
         #ifdef _WIN32
             "C:/Program Files",
@@ -45,7 +45,7 @@ int main(void) {
     const size_t root_count = sizeof(roots) / sizeof(roots[0]);
 
     #ifdef _WIN32
-        const char* search_name = "rcc.exe";
+        const char* search_name = "main.cpp";
     #elif __APPLE__
         const char* search_name = "app store";
     #else

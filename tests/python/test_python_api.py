@@ -436,7 +436,7 @@ if __name__ == "__main__":
 
     # Same search behavior as your original C example.
     if SYSTEM == "Windows":
-        search_name = "rcc.exe"
+        search_name = "main.cpp"
 
     elif SYSTEM == "Darwin":
         search_name = "app store"
