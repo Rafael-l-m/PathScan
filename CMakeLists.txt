@@ -33,6 +33,10 @@ add_library(PathScan SHARED
 
 add_library(PathScan::PathScan ALIAS PathScan)
 
+if (WIN32)
+    target_compile_definitions(PathScan PRIVATE NOMINMAX)
+endif ()
+
 target_compile_features(PathScan PUBLIC cxx_std_17)
 
 target_include_directories(PathScan
